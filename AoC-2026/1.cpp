@@ -10,8 +10,6 @@
 
 ll ans = 1;
 map<ll, ll> m_ids;
-// int n_row = 0, n_col = 0;
-// pii ds[4] = {{0, 1}, {1, 0}, {0, -1}, {-1, 0}};
 stringstream ss;
 
 void read_input() {

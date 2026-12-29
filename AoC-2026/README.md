@@ -1,10 +1,15 @@
 # Advent of Code 2026
 
 <div align="center">
-    <img src="https://img.shields.io/badge/Stars%20⭐-4/24-yellow">
+    <img src="https://img.shields.io/badge/Stars%20⭐-6/24-yellow">
 </div>
 
 ![aoc2026](aoc2026.png)
+
+## Day 3
+
+- Given the coordinates of a pair of trees, the coordinates of the other two can be derived.
+- If the other two coordinates are trees in the map, then we have a square.
 
 ## Day 2
 
