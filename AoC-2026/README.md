@@ -1,10 +1,14 @@
 # Advent of Code 2026
 
 <div align="center">
-    <img src="https://img.shields.io/badge/Stars%20⭐-6/24-yellow">
+    <img src="https://img.shields.io/badge/Stars%20⭐-8/24-yellow">
 </div>
 
 ![aoc2026](aoc2026.png)
+
+## Day 4
+
+- For each length, maintain a substring as a template to compare with the full string
 
 ## Day 3
 

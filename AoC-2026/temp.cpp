@@ -21,6 +21,9 @@ void read_input() {
 
 void solve() {
     // TODO(Duck): duck
+#ifdef PART1
+#else   // PART2
+#endif  // PART1
 }
 
 int main(int argc, char const *argv[]) {
