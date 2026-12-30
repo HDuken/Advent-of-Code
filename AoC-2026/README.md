@@ -1,10 +1,15 @@
 # Advent of Code 2026
 
 <div align="center">
-    <img src="https://img.shields.io/badge/Stars%20⭐-8/24-yellow">
+    <img src="https://img.shields.io/badge/Stars%20⭐-10/24-yellow">
 </div>
 
 ![aoc2026](aoc2026.png)
+
+## Day 5
+
+- For both parts, create a function to compute output after pressing a button
+- For part 2, maintain a set of all possible values. Similarly to bread-first search, treat a value as a node, extend that node with all buttons to have child nodes.
 
 ## Day 4
 
