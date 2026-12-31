@@ -1,10 +1,15 @@
 # Advent of Code 2026
 
 <div align="center">
-    <img src="https://img.shields.io/badge/Stars%20⭐-10/24-yellow">
+    <img src="https://img.shields.io/badge/Stars%20⭐-12/24-yellow">
 </div>
 
 ![aoc2026](aoc2026.png)
+
+## Day 7
+
+- For part 1, recursively locate the points that the current location depends on, until reaching known coordinates
+- For part 2, some locations are never defined, so recursion is not enough. Treat each line as a linear equation, then use Gaussian elimination to solve for X.
 
 ## Day 5
 
