@@ -1,7 +1,7 @@
 # Advent of Code 2026
 
 <div align="center">
-    <img src="https://img.shields.io/badge/Stars%20⭐-12/24-yellow">
+    <img src="https://img.shields.io/badge/Stars%20⭐-14/24-yellow">
 </div>
 
 ![aoc2026](aoc2026.png)
@@ -10,6 +10,11 @@
 
 - For part 1, recursively locate the points that the current location depends on, until reaching known coordinates
 - For part 2, some locations are never defined, so recursion is not enough. Treat each line as a linear equation, then use Gaussian elimination to solve for X.
+
+## Day 6
+
+- For part 1, corners are the only lights with 2 neighbors. Run a breadth-first search from all of them at once, the middle light is the farthest from its nearest corner.
+- For part 2, use the steps to 2 neighboring corners as coordinates. Then write the path from light 1 to 2026 as a mix of the paths 1 to 2 and 1 to 3; the same mix holds for the real coordinates.
 
 ## Day 5
 
